@@ -1,0 +1,9 @@
+GPU: NVIDIA GeForce GTX 1650
+Model: LSTM  hidden=64  layers=2  seq_len=10
+Training samples: 392  Val samples: 99
+Best epoch: 27 / 150
+
+Physics-only MAE:  3.271C
+Physics+LSTM MAE:  2.439C
+Improvement:       +25.4%
+Throttle accuracy: 76.8%

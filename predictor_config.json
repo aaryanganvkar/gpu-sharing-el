@@ -1,0 +1,26 @@
+{
+  "gpu_name": "NVIDIA GeForce GTX 1650",
+  "tau_s": 32.09,
+  "T_max_c": 83.0,
+  "ambient_c": 25.0,
+  "power_cap_w": 75.0,
+  "model_type": "lstm",
+  "seq_len": 10,
+  "hidden_size": 64,
+  "num_layers": 2,
+  "n_features": 7,
+  "physics_mae_c": 3.271,
+  "lstm_mae_c": 2.439,
+  "best_epoch": 27,
+  "features": [
+    "gpu_temp_at_start",
+    "prev_job_power_w",
+    "next_job_power_w",
+    "next_job_duration_s",
+    "T_eq_next",
+    "delta_T_eq",
+    "physics_pred_peak"
+  ],
+  "target_regression": "residual_vs_physics_peak",
+  "target_classification": "did_throttle"
+}

@@ -1,0 +1,65 @@
+{
+  "gpu_name": "NVIDIA GeForce GTX 1650",
+  "power_cap_w": 75.0,
+  "tau_s": 32.09,
+  "T_max_c": 83.0,
+  "ambient_c": 25.0,
+  "profiles": {
+    "matmul_fp16_4096": {
+      "mean_power_w": 36.6,
+      "std_power_w": 0.3,
+      "mean_temp_c": 79.9,
+      "T_eq_estimated_c": 53.3,
+      "tau_s": 32.09,
+      "n_samples": 60
+    },
+    "matmul_fp32_2048": {
+      "mean_power_w": 38.0,
+      "std_power_w": 2.0,
+      "mean_temp_c": 83.8,
+      "T_eq_estimated_c": 54.4,
+      "tau_s": 32.09,
+      "n_samples": 60
+    },
+    "matmul_fp32_1024": {
+      "mean_power_w": 36.0,
+      "std_power_w": 3.7,
+      "mean_temp_c": 83.7,
+      "T_eq_estimated_c": 52.8,
+      "tau_s": 32.09,
+      "n_samples": 60
+    },
+    "conv2d_224": {
+      "mean_power_w": 35.7,
+      "std_power_w": 4.0,
+      "mean_temp_c": 84.7,
+      "T_eq_estimated_c": 52.6,
+      "tau_s": 32.09,
+      "n_samples": 60
+    },
+    "attention_256": {
+      "mean_power_w": 36.0,
+      "std_power_w": 2.9,
+      "mean_temp_c": 83.0,
+      "T_eq_estimated_c": 52.9,
+      "tau_s": 32.09,
+      "n_samples": 60
+    },
+    "mlp_train_512": {
+      "mean_power_w": 38.4,
+      "std_power_w": 4.9,
+      "mean_temp_c": 84.6,
+      "T_eq_estimated_c": 54.7,
+      "tau_s": 32.09,
+      "n_samples": 60
+    },
+    "idle": {
+      "mean_power_w": 3.7,
+      "std_power_w": 0.1,
+      "mean_temp_c": 55.5,
+      "T_eq_estimated_c": 27.9,
+      "tau_s": 32.09,
+      "n_samples": 60
+    }
+  }
+}
